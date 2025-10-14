@@ -1,33 +1,75 @@
-/*========================================
+/*=============================================
 Table of Contents!
-==========================================
-
-==========================================
+===============================================
+Website- Alices Adventures in the Wonderland
+Author - Matteo Setosta
+Student ID - 0886068
+Assignment: 5
+Copyright: 2025
+Last Edited: October 14, 2025
+===============================================
+1. General Styles
+2. Header
+3. Article
+4. figure
+5. images
+6. Footer
+7. 2 column layout
+===============================================
 Color Guide!
-==========================================
-
+===============================================
+rgb(92,225,244) - light blue (background)
+#f4ed46 - light yellow (borders)
+#ffeaca - very light yellow (image border)
+#000000 - black (footer border)
 ==========================================
 Typography Guide!
 ==========================================
-
+h1 - Ausa, Arial, sans-serif - 3em
+h2 - Ausa, Arial, sans-serif  - 2.1em
+header p - Ausa, Arial, sans-serif 1.4em
+p - Playfair Display,Arial, sans-serif - 1em
 ==========================================*/
 
 /*General Styles*/
 body {
-    background-color: rgb(150, 1, 219); 
-    line-height: 1.6em;
-    word-spacing: 0.3em;
+    background-color: rgb(92,225,244); 
     color: white;
-    margin: 0;
-    padding: 0;
+    padding: 1.3em;
 }
+
 /* Header */
 header {
     text-align: center;
     padding: 1em;
+    border-top: 2px #f4ed46 solid;
+    border-radius: 13px;
+    padding-top: 0.7em;
+    margin-top: 0;
+}
+
+header p {
+    display: inline;
+    text-align: center;
+    padding: 0.5em;
+    border-bottom: 2px #f4ed46 solid;
+    border-radius: 13px;
+    padding-bottom: 0.7em;
+   
+
 }
 /* Article */
+article {
+    padding: 1em;
+    text-align: justify;
+    margin-right: 1em;
+}
 
+article h2:nth-of-type(2) {
+    text-decoration: dashed underline;
+    text-decoration-color: #f4ed46;
+   
+}
 
 /*centering  the image in the figure*/
 figure {
@@ -38,17 +80,19 @@ figure {
 
 /*images*/
 body > img  {
-    position: absolute;
+    position: fixed;
     top: 10px;
     right: 10px;
     width: 100px;
     vertical-align: top;
 }
+
 figure img {
     max-width: 384px;
     height: auto;
     margin: auto;
-    padding: 1em;
+    padding: 0.4em;
+    border: 2px #ffeaca solid;
 
 }
 
@@ -57,32 +101,31 @@ footer {
     text-align: center;
     padding: 1em;
     font-size: 0.8em;
-    border: 2px solid black;
+    border: 2px black dashed;
    
 }
 
  
-
 /* 2 column layout */
 main {
     display: flex;
 }
+
 article {
     flex-basis: 60%;
    
 }
+
 figure {
     flex-basis: 40%;
 
 }
+
 header, main, footer {
     min-width: 600px;
     max-width: 960px;
     margin: auto;
 }
-
-
-
 
 /* Typography */
 
@@ -96,23 +139,25 @@ header, main, footer {
 body {
     font-family: "Playfair Display",Arial, sans-serif;
     font-size: 1em;
+    line-height: 1.6em;
+    word-spacing: 0.3em;
+    letter-spacing: 0.05em;
+    
 }
 h1 {
     font-family: "AUSA", Arial, sans-serif;
     font-size: 3em;
     line-height: 1em;
-    border-top: 2px solid black;
-    border-radius: 10px;
-    padding-top: 0.2em;
-    margin-top: 0;
 }   
+
 body > header p {
     font-family: "AUSA", Arial, sans-serif;
     font-size: 1.4em;
     line-height: 1.7em;
 }
+
 h2 {
     font-family: "AUSA", Arial, sans-serif;
     font-size: 2.1em;
-    line-height: 1.9em;
+    line-height: 1.6em;
 }
