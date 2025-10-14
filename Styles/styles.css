@@ -16,14 +16,18 @@ Typography Guide!
 body {
     background-color: rgb(150, 1, 219); 
     line-height: 1.6em;
+    word-spacing: 0.3em;
     color: white;
     margin: 0;
     padding: 0;
 }
+/* Header */
 header {
     text-align: center;
     padding: 1em;
 }
+/* Article */
+
 
 /*centering  the image in the figure*/
 figure {
@@ -44,9 +48,18 @@ figure img {
     max-width: 384px;
     height: auto;
     margin: auto;
+    padding: 1em;
 
 }
 
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1em;
+    font-size: 0.8em;
+    border: 2px solid black;
+   
+}
 
  
 
@@ -87,7 +100,11 @@ body {
 h1 {
     font-family: "AUSA", Arial, sans-serif;
     font-size: 3em;
-    line-height: 1.2em;;
+    line-height: 1em;
+    border-top: 2px solid black;
+    border-radius: 10px;
+    padding-top: 0.2em;
+    margin-top: 0;
 }   
 body > header p {
     font-family: "AUSA", Arial, sans-serif;
