@@ -12,7 +12,34 @@ Typography Guide!
 
 ==========================================*/
 
+/*General Styles*/
+body {
+    background-color: rgb(150, 1, 219); 
+    line-height: 1.6em;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
 
+
+/*images*/
+
+
+/* 2 column layout */
+main {
+    display: flex;
+}
+article {
+    flex-basis: 60%;
+}
+figure {
+    flex-basis: 40%;
+}
+header, main, footer {
+    min-width: 600px;
+    max-width: 960px;
+    margin: auto;
+}
 
 
 
@@ -23,31 +50,25 @@ Typography Guide!
     font-family: "AUSA";
     src: url("../Fonts/AUSA.ttf") format('truetype');
     font-weight: bold;
-    font-style: normal;
     }
 
 
 body {
     font-family: "Playfair Display",Arial, sans-serif;
     font-size: 1em;
-    line-height: 1.6em;
-    color: black;
-    margin: 0;
-    padding: 0;
-
 }
 h1 {
     font-family: "AUSA", Arial, sans-serif;
     font-size: 3em;
-    line-height: 1.2em;
+    line-height: 1.2em;;
 }   
-body > header h2 {
+body > header p {
     font-family: "AUSA", Arial, sans-serif;
-    font-size: 1.7em;
-    line-height: 1.5em;
+    font-size: 1.4em;
+    line-height: 1.7em;
 }
 h2 {
     font-family: "AUSA", Arial, sans-serif;
     font-size: 2.1em;
-    line-height: 1.5em;
+    line-height: 1.9em;
 }
